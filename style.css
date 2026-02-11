@@ -1,0 +1,14 @@
+.todo-list-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.todo-list-container li {
+    background: #f4f4f4;
+    margin: 10px 0;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+    color: #333;
+}
