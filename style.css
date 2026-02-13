@@ -1,14 +1,30 @@
-.todo-list-container ul {
-    list-style: none;
-    padding: 0;
-}
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #f4f7f6; color: #333; }
 
-.todo-list-container li {
-    background: #f4f4f4;
-    margin: 10px 0;
-    padding: 15px;
-    display: flex;
-    justify-content: space-between;
-    border-radius: 5px;
-    color: #333;
-}
+.main-wrapper { width: 100%; min-height: 100vh; }
+
+.navbar { background: #136e1b; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; color: white; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.logo { font-size: 24px; font-weight: bold; }
+
+.btn-logout { background: #ff4757; color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: bold; transition: 0.3s; }
+.btn-logout:hover { background: #ff6b81; }
+
+.content-container { max-width: 700px; margin: 40px auto; padding: 20px; }
+
+.input-card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); margin-bottom: 30px; }
+.input-card h2 { margin-bottom: 20px; font-size: 22px; color: #136e1b; }
+
+.input-box { display: flex; gap: 15px; }
+#todoInput { flex: 1; padding: 15px; border: 2px solid #ddd; border-radius: 10px; font-size: 18px; outline: none; }
+#todoInput:focus { border-color: #136e1b; }
+
+.btn-add { background: #136e1b; color: white; border: none; padding: 0 25px; border-radius: 10px; font-weight: bold; cursor: pointer; font-size: 16px; }
+
+.list-section h3 { margin-bottom: 20px; font-size: 20px; border-bottom: 2px solid #136e1b; display: inline-block; padding-bottom: 5px; }
+
+li { background: white; margin-bottom: 15px; padding: 20px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-left: 8px solid #136e1b; }
+.task-text { font-size: 20px; font-weight: 500; color: #444; }
+
+.actions { display: flex; gap: 10px; }
+.btn-edit { background: #e1f5fe; color: #0288d1; border: none; padding: 10px 15px; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 14px; }
+.btn-delete { background: #ffebee; color: #d32f2f; border: none; padding: 10px 15px; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 14px; }
